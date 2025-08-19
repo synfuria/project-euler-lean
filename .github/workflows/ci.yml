@@ -1,0 +1,19 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container:
+      image: leanprovercommunity/mathlib:latest
+      options: --user root
+    steps:
+      - uses: actions/checkout@v4
+      - run: lake build
+      - run: lake build EulerProofs
+      - run: lake exe runner

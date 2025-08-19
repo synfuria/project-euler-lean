@@ -1,0 +1,34 @@
+# Lean build artifacts
+lake-manifest.json
+lakefile.olean
+lakefile.ilean
+lakefile.trace
+
+# Lean source build artifacts
+*.olean
+*.ilean
+*.trace
+
+# Lake build directory
+build/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
+.lake/
